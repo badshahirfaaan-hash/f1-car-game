@@ -1,0 +1,33 @@
+{
+  "name": "f1-car-game",
+  "version": "1.0.0",
+  "description": "A 3D racing game built with Three.js featuring car physics, obstacles, and real-time gameplay",
+  "main": "main.js",
+  "scripts": {
+    "start": "Open index.html in your browser or use a local server",
+    "dev": "python -m http.server 8000"
+  },
+  "keywords": [
+    "3d",
+    "game",
+    "racing",
+    "f1",
+    "car",
+    "three.js",
+    "javascript",
+    "webgl"
+  ],
+  "author": "badshahirfaaan-hash",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/badshahirfaaan-hash/f1-car-game.git"
+  },
+  "dependencies": {
+    "three": "^r128"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}
